@@ -1,18 +1,4 @@
-#====================== - STEPS OF RETRIEVERS RAG :- [PHASE TWO 2] - =======================================================
-
-# 1. The user sends the query (questions) or prompt, to the LLM (the query is a kind of query, that is releated to the things that is uploaded in your vector database )
-#                                 means this query ask questions related to the pdf or embeddings store in the V.DB
-
-# 2. after that we create a Embeddings of that Query 
-# 3. after creating embedding of these query, these query goes to the Retrievers 
-
-# NOW, WHAT IS RETRIEVERS WORK:- RETRIVER KA MTLB KUCHH VAPIS LEKE ANA MEANS KUCHH RETURN KRNA 
-
-# 4. after that the retriever search something in the Vectore Database (in the V.DB there is a lot of chunks,)
-# 5. so after that retriver uses the so many searching techniques to retrive the similar chunks  (EX= similarity serch/cosine similarity, educludina distance, dot product)
-
-
-#================== - THIS IS THE COMPLETE STEPS OF RAG SYSTEM PHASE:2 - ============================================================
+#================== - STEPS OF RAG SYSTEM PHASE:2 - ============================================================
 
 # 1. user send the query to the llm 
 # 2. convert the user query into the embeddings, means into the vector [vector like a number of list ]
@@ -26,13 +12,10 @@
 # 8. after that we will go toward prompt template(wy we use prompt template- because we deside the role and Ai behave properly , )
 # 9. after that, that prompt we send to the LLM (now the brain of LLM, work on these PDF data and a similar data of the query and also reponse on question/ quesry )
 # 10. and after that its generate a response 
-
-# SO THIS IS THE PROPER ARCHITECHTURE OM RAG SYSTEM 
-
 #-----------------      ---------------------------       --------------------     ---------------      ----------------
 
 #===================================================================
-# THIS IS THE MAIN CODE OF RETRIVERS [THIS IS A PHASE-2]
+# CODE OF RETRIVERS [THIS IS A PHASE-2]
 #===================================================================
 
 #=========== import imp library =======================================================================
@@ -109,13 +92,3 @@ while True:
 
 
 
-# ==================== HOW TO CREATE UI ==================================
-#1. copy the above code and past in chaat gpt 
-#2. and tell the chat gpt this code is written in the main.py 
-#3. then copy the create_database.py code and pase in the chat gpt 
-#5. and tell chat gpt this code is under the databsa.py 
-
-#6. give this prompt to the chat gpt:- and i want to create a UI for this application 
-# that i have created and can you please create the UI using streamlit and also give the user the role uploading the book  
-#       
-#7. after that i will tell the chat gpt to create a UI using flask, or fast api or streamlit etc 
